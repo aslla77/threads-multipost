@@ -6,6 +6,8 @@
 
 **Meta와 관계없는 비공식 도구이며, 공식 Threads API를 씁니다.** (Unofficial, not affiliated with Meta; uses the official Threads API.)
 
+![동작 방식: 한 번 쓰고 미리보기와 승인을 거쳐 언어별 계정마다 글 하나](assets/how-it-works-ko.png)
+
 ## 하는 일
 
 - 같은 제품이나 브랜드를 홍보하는 언어별 계정 묶음용입니다. 원문 계정 언어로 쓴 원문 하나와, 대상 계정마다 번역·현지화한 글 하나. 한 번 실행에 계정마다 글은 하나씩만 올라갑니다.
@@ -77,6 +79,8 @@ CLI는 설치된 플러그인 안의 `skills/threads-multipost/scripts/threads_m
 > **나:** 올려.
 >
 > **어시스턴트:** 모든 계정에 올리고 계정별 게시 주소를 알려 줍니다.
+
+![미리보기 페이지: 계정마다 올라갈 글과 해석](assets/preview-ko.png)
 
 미리보기 뒤에 고쳐 달라고 하면 새 미리보기를 만들고 다시 승인을 받습니다.
 

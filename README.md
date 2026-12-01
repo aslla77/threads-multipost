@@ -6,6 +6,8 @@ A Claude Code and Codex plugin for promotion accounts that run one Threads accou
 
 **Unofficial, not affiliated with Meta; uses the official Threads API.**
 
+![How it works: write once, preview, approve, one localized post per language account](assets/how-it-works-en.png)
+
 ## What it does
 
 - Built for a set of language accounts that promote the same product or brand: one original in your source account's language, plus one translated and localized post per target account. Each account gets exactly one post per run.
@@ -77,6 +79,8 @@ The CLI is `skills/threads-multipost/scripts/threads_multipost.py` inside the in
 > **You:** Post it.
 >
 > **Assistant:** posts to every account and reports each permalink.
+
+![Preview page: each account's post next to its meaning](assets/preview-en.png)
 
 Any change you ask for after the preview produces a new preview and needs a new approval.
 
