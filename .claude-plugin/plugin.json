@@ -1,0 +1,12 @@
+{
+  "name": "threads-multipost",
+  "version": "2.0.0",
+  "description": "Post one text, image or video to several of your Threads accounts at once, with a translated and localized version per account, a preview page and explicit chat approval. Uses the official Threads API.",
+  "author": {
+    "name": "Aslla Soft"
+  },
+  "homepage": "https://github.com/aslla77/threads-multipost",
+  "repository": "https://github.com/aslla77/threads-multipost",
+  "license": "MIT",
+  "keywords": ["threads", "social", "multi-account", "translation", "localization"]
+}

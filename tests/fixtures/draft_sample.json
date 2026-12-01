@@ -1,0 +1,29 @@
+{
+  "title": "12월 첫날 글",
+  "posts": [
+    {
+      "alias": "kr",
+      "lang": "한국어 · 원문",
+      "local_time": "한국 12/1 화 10:46",
+      "text": "11월에 저는 '예시 앱'으로 기록을 107가지 했네요.\n이번 달은 저번 달보다 더 많은 일을 해서 알찬 12월 보내겠습니다.\n여러분은 올해 남은 한 달, 12월에 꼭 이루고 싶은 게 있나요?",
+      "replies": [
+        "App Store: https://apps.apple.com/kr/app/id1234567890",
+        "Google Play: https://play.google.com/store/apps/details?id=com.example.app&hl=ko"
+      ],
+      "gloss": "",
+      "localize": "원문 그대로, 앱 이름에 작은따옴표('예시 앱'), 띄어쓰기(\"이번 달\"·\"저번 달\")와 마침표만 정리"
+    },
+    {
+      "alias": "en",
+      "lang": "English",
+      "local_time": "미국 동부 11/30 월 20:46",
+      "text": "I logged 107 things in \"Example App\" in November.\nIn December I'm aiming to do even more and make it a full month.\nWhat's one thing you really want to achieve in December, the last month of the year?",
+      "replies": [
+        "App Store: https://apps.apple.com/us/app/id1234567890",
+        "Google Play: https://play.google.com/store/apps/details?id=com.example.app&hl=en"
+      ],
+      "gloss": "11월에 \"Example App\"으로 107가지를 기록했어요. 12월엔 더 많이 해서 꽉 찬 한 달로 만들 거예요. 올해 마지막 달인 12월에 꼭 이루고 싶은 일 하나는 뭔가요?",
+      "localize": "앱 이름을 미국 스토어 이름 \"Example App\"으로(큰따옴표). 미국은 아직 11월 30일 저녁이라 \"이번 달·저번 달\" 대신 \"11월·12월\"로 씀. 링크는 미국 App Store·영어 Google Play"
+    }
+  ]
+}

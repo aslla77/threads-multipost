@@ -1,0 +1,14 @@
+{
+  "name": "threads-multipost",
+  "description": "Threads multi-account posting with per-account localization",
+  "owner": {
+    "name": "Aslla Soft"
+  },
+  "plugins": [
+    {
+      "name": "threads-multipost",
+      "source": "./",
+      "description": "Post to several Threads accounts at once with a localized version per account, a preview page and chat approval."
+    }
+  ]
+}
