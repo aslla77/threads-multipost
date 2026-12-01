@@ -2,17 +2,23 @@
 
 [English](README.md)
 
-글, 사진, 동영상 하나를 내 Threads 계정 여러 개에 한 번에 올리는 Claude Code·Codex 플러그인입니다. 글은 한 번만 쓰면 됩니다. 어시스턴트가 계정마다 현지화한 글(언어, 앱 이름, 통화, 현지 날짜)을 만들고 미리보기 페이지를 보여 준 뒤, 채팅에서 승인해야만 올립니다.
+언어마다 Threads 계정을 따로 운영하는 홍보 계정을 위한 Claude Code·Codex 플러그인입니다. 예를 들어 한국어, 번체 중국어, 일본어, 영어 계정 4개가 있다면, 글을 한 번 쓰면 한 번 실행으로 계정마다 현지화한 글을 하나씩 올립니다(계정 4개, 글 4개). 어시스턴트가 계정마다 언어, 앱 이름, 통화, 현지 날짜를 맞춘 글을 만들고 미리보기 페이지를 보여 준 뒤, 채팅에서 승인해야만 올립니다.
 
 **Meta와 관계없는 비공식 도구이며, 공식 Threads API를 씁니다.** (Unofficial, not affiliated with Meta; uses the official Threads API.)
 
 ## 하는 일
 
-- 원문 계정의 언어로 쓴 원문 하나와, 대상 계정마다 번역·현지화한 글.
+- 같은 제품이나 브랜드를 홍보하는 언어별 계정 묶음용입니다. 원문 계정 언어로 쓴 원문 하나와, 대상 계정마다 번역·현지화한 글 하나. 한 번 실행에 계정마다 글은 하나씩만 올라갑니다.
 - 내 컴퓨터에서 열리는 미리보기 페이지: 왼쪽에 올릴 글, 오른쪽에 뜻과 현지화 내용, 글마다 답글은 접어서 표시.
 - 그 미리보기를 채팅에서 명시적으로 승인한 뒤에만 게시. 승인 뒤 고치면 새 미리보기와 새 승인이 필요합니다.
 - 내 규칙 파일에 적은 앱에 한해 App Store·Google Play 링크 답글(선택).
 - 안전장치: 같은 계정에 두 번 올리지 않음, 동시 실행 잠금, 토큰은 내 컴퓨터에만 저장하고 출력에서는 가림.
+
+## 시작 전에: 계정은 천천히 만드세요
+
+**하루에 Threads(또는 Instagram) 계정을 여러 개 만들지 마세요.** Meta의 스팸 정책은 계정을 "수동이든 자동이든 매우 높은 빈도로" 만드는 것을 다루며, 빈도가 낮더라도 다른 스팸 신호가 있으면 계정을 제한할 수 있다고 합니다 [1]. 정확한 개수는 공개하지 않으니, 언어별 계정은 며칠에 나눠 만들고 연결하기 전에 한동안 평소처럼 써 주세요.
+
+같은 정책은 반복되는 콘텐츠도 스팸 신호로 봅니다 [1]. 그래서 계정마다 같은 글을 복사하지 않고 현지화한 글을 따로 올립니다.
 
 ## 필요한 것
 
@@ -95,6 +101,8 @@ PYTHONPATH=skills/threads-multipost/scripts python3 -W error -m unittest discove
 MIT. [LICENSE](LICENSE)를 보세요.
 
 ## References
+
+- [1] Meta 투명성 센터, 스팸 정책: https://transparency.meta.com/policies/community-standards/spam/
 
 - Threads API: https://developers.facebook.com/docs/threads
 - Cloudflare Quick Tunnels: https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/

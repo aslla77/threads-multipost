@@ -1,7 +1,7 @@
 {
   "name": "threads-multipost",
-  "version": "2.0.0",
-  "description": "Post one text, image or video to several of your Threads accounts at once, with a translated and localized version per account, a preview page and explicit chat approval. Uses the official Threads API.",
+  "version": "2.0.1",
+  "description": "For promotion accounts that run one Threads account per language: write once, publish one localized post to each language account in a single run, with a preview page and explicit chat approval. Uses the official Threads API.",
   "author": {
     "name": "Aslla Soft"
   },

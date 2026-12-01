@@ -36,6 +36,8 @@ Steps 1–4 once per Meta app. Steps 5–10 for each Threads account.
 
 To add another account later, repeat from step 5 and switch the Chrome login again (step 7).
 
+**Create new accounts slowly.** Do not create many Threads or Instagram accounts in one day: Meta's Spam policy covers creating accounts "at very high frequencies" and Meta may restrict accounts when other spam signals are present (https://transparency.meta.com/policies/community-standards/spam/). Meta publishes no exact number; spread new language accounts over several days.
+
 ## After the accounts are connected
 
 - Profiles: for any account `doctor` reports as `profile missing`, ask the user and run `threads_multipost.py account set <alias> --lang <code> --country <CC> --tz <IANA>`. Add `--source` to the one account where the original text goes (setting it moves the mark from any other account and moves that account to the front of the default targets). `account set` without `--source` keeps the current mark; `--no-source` removes it.

@@ -41,7 +41,7 @@ class PackagingTest(unittest.TestCase):
         plugin = json.loads(read(MANIFESTS[1]))
         codex = json.loads(read(MANIFESTS[2]))
         for data in (plugin, codex):
-            self.assertEqual(data["version"], "2.0.0")
+            self.assertEqual(data["version"], "2.0.1")
             self.assertEqual(data["license"], "MIT")
             self.assertEqual(data["author"], {"name": "Aslla Soft"})
         market = json.loads(read(MANIFESTS[0]))

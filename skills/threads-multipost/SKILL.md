@@ -1,6 +1,6 @@
 ---
 name: threads-multipost
-description: Post text, an image or a video to several of the user's Threads accounts at once through the official Threads API, with a translated and localized version per account, a preview page and explicit chat approval; also connects Threads tokens, lists and switches accounts and sets per-account language, country and time zone. Use when the user asks to post to Threads or to multiple Threads accounts, to translate or localize a Threads post for each account, or to connect or save a Threads token.
+description: For promotion accounts that run one Threads account per language — write a post once and publish one localized post to each language account in a single run (e.g. 4 accounts, 4 posts) through the official Threads API, with a preview page and explicit chat approval; also connects Threads tokens, lists and switches accounts and sets per-account language, country and time zone. Use when the user asks to post to their Threads language accounts or multiple Threads accounts, to translate or localize a Threads post for each account, or to connect or save a Threads token.
 ---
 
 # Threads multi-account posting
@@ -49,9 +49,12 @@ The CLI cannot see what a `media.url` serves. Use only an address whose content 
 
 ## Accounts, targets and rules
 
+This skill is for a set of promotion accounts, one Threads account per language. Each run posts exactly one localized post to each target account.
+
 - Run `threads_multipost.py accounts` to get the real aliases, @handles and each account's `lang/country/timezone`. The account marked `source` is where the original text goes. Do not guess handles or languages.
 - Target accounts: if the user names accounts, use exactly those. Otherwise use the default targets (`Default targets:` line). If that is `(none)`, ask the user every time.
 - Before writing a draft, read `<config>/rules.md`. Follow its writing rules. App names per country, Apple IDs and Google Play packages come only from its app table; if a needed app or field is missing, ask the user and offer to add it to `rules.md`. Do not reuse IDs from memory or from examples.
+- When the user plans to create new Threads or Instagram accounts for more languages, warn them first: do not create many accounts in one day. Meta's Spam policy covers creating accounts "at very high frequencies" and Meta may restrict accounts when other spam signals are present (https://transparency.meta.com/policies/community-standards/spam/). Meta publishes no exact number, so suggest spreading new accounts over several days. Never write the same text to several accounts; each gets its own localized version.
 
 ## Workflow
 

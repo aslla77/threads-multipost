@@ -8,7 +8,7 @@
     {
       "name": "threads-multipost",
       "source": "./",
-      "description": "Post to several Threads accounts at once with a localized version per account, a preview page and chat approval."
+      "description": "One localized post to each of your language-specific Threads promotion accounts in one run, with a preview page and chat approval."
     }
   ]
 }

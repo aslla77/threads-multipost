@@ -2,17 +2,23 @@
 
 [한국어](README.ko.md)
 
-A Claude Code and Codex plugin that posts one text, image or video to several of your Threads accounts at once. You write the post once; the assistant writes a localized version for each account (language, app names, currency, local dates), shows a preview page, and posts only after you approve it in chat.
+A Claude Code and Codex plugin for promotion accounts that run one Threads account per language, for example Korean, Traditional Chinese, Japanese and English. You write a post once; in one run it publishes one localized post to each of your language accounts (four accounts, four posts). The assistant adapts each version to its account (language, app names, currency, local dates), shows a preview page, and posts only after you approve it in chat.
 
 **Unofficial, not affiliated with Meta; uses the official Threads API.**
 
 ## What it does
 
-- One original in your source account's language, plus a translated and localized version per target account.
+- Built for a set of language accounts that promote the same product or brand: one original in your source account's language, plus one translated and localized post per target account. Each account gets exactly one post per run.
 - A local preview page: the post to upload on the left, its meaning and localization notes on the right, replies collapsed under each post.
 - Posting only after explicit approval of that exact preview in chat. Edits after approval require a new preview and a new approval.
 - Optional App Store and Google Play link replies for apps you list in your own rules file.
 - Safeguards: no double posting to an account, a lock against parallel runs, tokens kept only on your computer and masked in output.
+
+## Before you start: create accounts slowly
+
+**Do not create many Threads (or Instagram) accounts in one day.** Meta's Spam policy covers creating accounts "manually or automatically, at very high frequencies", and Meta may restrict accounts that act at lower frequencies when other spam signals are present [1]. Meta does not publish an exact number, so spread new language accounts over several days and use each one normally before connecting it.
+
+The same policy names repetitive content as a spam signal [1]. This is why every account gets its own localized version instead of a copy of the same text.
 
 ## Requirements
 
@@ -64,7 +70,7 @@ The CLI is `skills/threads-multipost/scripts/threads_multipost.py` inside the in
 
 ## Usage example
 
-> **You:** Post this to my Threads accounts: "I finished my first 10K run today. Next goal: a half marathon in spring."
+> **You:** Post this to my four language accounts: "I finished my first 10K run today. Next goal: a half marathon in spring."
 >
 > **Assistant:** writes a draft with the original for your source account and a localized version for each default target account, runs the checks, opens the preview and lists the accounts it will post to.
 >
@@ -96,6 +102,7 @@ MIT. See [LICENSE](LICENSE).
 
 ## References
 
+- [1] Meta Transparency Center, Spam policy: https://transparency.meta.com/policies/community-standards/spam/
 - Threads API: https://developers.facebook.com/docs/threads
 - Cloudflare Quick Tunnels: https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/
 - Cloudflare Tunnel (remotely managed): https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/get-started/create-remote-tunnel/
